@@ -1,6 +1,8 @@
 title: My Notes
 description: personal knowledge base
 theme: minima
+baseurl: "/notes"
+url: "https://jason-kang.github.io"
 markdown: kramdown
 plugins:
   - jekyll-feed
