@@ -1,0 +1,6 @@
+title: My Notes
+description: personal knowledge base
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
